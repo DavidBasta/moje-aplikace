@@ -1,0 +1,14 @@
+{
+    "name": "Hello Wrold PWA",
+    "short_name": "Hello",
+    "description": "Jednoducha PWA - Hello Wrold",
+    "start_url": "index.html",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "../images/earth-icon.svg",
+            "sizes": "48x48",
+            "type": "'image/svg+xml"
+        }
+    ]
+}

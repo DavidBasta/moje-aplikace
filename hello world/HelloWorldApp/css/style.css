@@ -1,0 +1,22 @@
+body {
+    text-align: center;
+    font-family: sans-serif;
+    padding: 64px;
+}
+
+button {
+    background: #000000;
+    border-radius: 1rem;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 2rem;
+    padding: 1.5rem 4rem;
+    transition: all 100ms;
+
+    &:hover {
+        background: #ffffff;
+        border: 4px solid #000000;
+        color: #000000;
+    }
+}

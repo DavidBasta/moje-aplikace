@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulacka</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <div>
+        <h1>Kalkulačka velicin</h1>
+        <p>Náboj[C]:</p>
+        <input type="number" id="C" placeholder="Náboj[C]" />
+        <p>Napětí[V]:</p>
+        <input type="number" id="V" placeholder="Napeti[V]" />
+        <p>Kapacita[F]:</p>
+        <input type="number" id="F" placeholder="Kapacita[F]" />
+        <button onclick="pocitej()">Vypočítat</button>
+        <div id="problem"></div>
+    </div>
+</body>
+</html>
